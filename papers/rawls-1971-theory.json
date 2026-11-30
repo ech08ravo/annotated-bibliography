@@ -24,7 +24,7 @@
   "issue": 1,
   "citations": {
     "source": "openalex",
-    "count": 25639,
+    "count": 25634,
     "by_year": [
       {
         "year": 2012,
@@ -32,63 +32,63 @@
       },
       {
         "year": 2013,
-        "count": 822
+        "count": 817
       },
       {
         "year": 2014,
-        "count": 810
+        "count": 809
       },
       {
         "year": 2015,
-        "count": 745
+        "count": 746
       },
       {
         "year": 2016,
-        "count": 822
+        "count": 820
       },
       {
         "year": 2017,
-        "count": 894
+        "count": 891
       },
       {
         "year": 2018,
-        "count": 942
+        "count": 941
       },
       {
         "year": 2019,
-        "count": 1245
+        "count": 1246
       },
       {
         "year": 2020,
-        "count": 1066
+        "count": 1063
       },
       {
         "year": 2021,
-        "count": 977
+        "count": 978
       },
       {
         "year": 2022,
-        "count": 922
+        "count": 924
       },
       {
         "year": 2023,
-        "count": 958
+        "count": 954
       },
       {
         "year": 2024,
-        "count": 1072
+        "count": 1079
       },
       {
         "year": 2025,
-        "count": 1687
+        "count": 1684
       },
       {
         "year": 2026,
-        "count": 1595
+        "count": 1618
       }
     ],
     "openalex_id": "https://openalex.org/W4213439731",
     "matched_by": "title",
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-11-30"
   }
 }

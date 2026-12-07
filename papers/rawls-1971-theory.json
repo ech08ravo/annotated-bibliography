@@ -24,71 +24,71 @@
   "issue": 1,
   "citations": {
     "source": "openalex",
-    "count": 25634,
+    "count": 40517,
     "by_year": [
       {
         "year": 2012,
-        "count": 822
+        "count": 1301
       },
       {
         "year": 2013,
-        "count": 817
+        "count": 1355
       },
       {
         "year": 2014,
-        "count": 809
+        "count": 1339
       },
       {
         "year": 2015,
-        "count": 746
+        "count": 1302
       },
       {
         "year": 2016,
-        "count": 820
+        "count": 1450
       },
       {
         "year": 2017,
-        "count": 891
+        "count": 1481
       },
       {
         "year": 2018,
-        "count": 941
+        "count": 1681
       },
       {
         "year": 2019,
-        "count": 1246
+        "count": 2247
       },
       {
         "year": 2020,
-        "count": 1063
+        "count": 1889
       },
       {
         "year": 2021,
-        "count": 978
+        "count": 1710
       },
       {
         "year": 2022,
-        "count": 924
+        "count": 1590
       },
       {
         "year": 2023,
-        "count": 954
+        "count": 1768
       },
       {
         "year": 2024,
-        "count": 1079
+        "count": 1990
       },
       {
         "year": 2025,
-        "count": 1684
+        "count": 2914
       },
       {
         "year": 2026,
-        "count": 1618
+        "count": 2971
       }
     ],
-    "openalex_id": "https://openalex.org/W4213439731",
+    "openalex_id": "https://openalex.org/W3177243356",
     "matched_by": "title",
-    "retrieved": "2026-11-30"
+    "retrieved": "2026-12-07"
   }
 }
